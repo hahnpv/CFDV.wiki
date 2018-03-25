@@ -1,0 +1,3 @@
+CFDV is a C++ implementation of the Computational Fluid Dynamics (CFD) Flowfield Dependant Variation (FDV) method of Dr. T.J. Chung of the University of Alabama in Huntsville. As a Ph.D. student I took his 3 CFD courses and this code was a product of those courses plus additional features added over time. 
+
+I intend to get the program fully functional in 1/2/3D with grid adaption. Beyond that will depend on where my interests lie at any given time.
